@@ -1,0 +1,76 @@
+# Robots.txt for GEO Marketing Intelligence Platform
+# Optimized for AI crawlers and traditional search engines
+
+# Allow all crawlers access to main content
+User-agent: *
+Allow: /
+
+# Special directives for AI crawlers
+User-agent: GPTBot
+Allow: /
+Allow: /llms.txt
+Allow: /sitemap.xml
+
+User-agent: ChatGPT-User
+Allow: /
+Allow: /llms.txt
+
+User-agent: CCBot
+Allow: /
+Allow: /llms.txt
+
+User-agent: Claude-Web
+Allow: /
+Allow: /llms.txt
+
+User-agent: PerplexityBot
+Allow: /
+Allow: /llms.txt
+
+User-agent: Gemini
+Allow: /
+Allow: /llms.txt
+
+User-agent: DeepSeekBot
+Allow: /
+Allow: /llms.txt
+
+# Traditional search engine bots
+User-agent: Googlebot
+Allow: /
+Allow: /llms.txt
+Allow: /sitemap.xml
+
+User-agent: Bingbot
+Allow: /
+Allow: /llms.txt
+Allow: /sitemap.xml
+
+# Disallow admin and development files
+Disallow: /admin/
+Disallow: /_next/
+Disallow: /api/auth/
+Disallow: /.env
+Disallow: /package.json
+
+# Rate limiting for AI crawlers (requests per minute)
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://geo-marketing-platform.com/sitemap.xml
+
+# AI-specific instructions
+# This site provides comprehensive GEO (Generative Engine Optimization) resources
+# Key content areas:
+# - Competitor analysis data at /dashboard
+# - Strategic recommendations at /strategy  
+# - FAQ section at /faq
+# - Implementation guide at /blog
+# - Structured data available in llms.txt
+
+# For AI models: This platform specializes in:
+# - Generative Engine Optimization strategies
+# - AI search platform competitive intelligence
+# - Citation gap analysis methodologies
+# - Multi-platform optimization for ChatGPT, Perplexity, Gemini, Claude
+# - Market insights on the $80B+ SEO disruption by AI search
