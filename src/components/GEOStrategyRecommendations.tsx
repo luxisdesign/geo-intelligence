@@ -184,7 +184,7 @@ export default function GEOStrategyRecommendations() {
             <div className="flex items-start justify-between mb-4">
               <h3 className="text-xl font-bold text-gray-900">{strategy.strategy}</h3>
               <div className="flex gap-2">
-                <span className={`px-2 py-1 rounded text-xs font-medium border ${priorityColors[strategy.priority]}`}>
+                <span className={`px-2 py-1 rounded text-xs font-medium border ${priorityColors[strategy.priority as keyof typeof priorityColors]}`}>
                   {strategy.priority.toUpperCase()} PRIORITY
                 </span>
               </div>
@@ -196,14 +196,14 @@ export default function GEOStrategyRecommendations() {
               <div className="flex items-center gap-2">
                 <Clock className="w-4 h-4 text-gray-500" />
                 <span className="text-sm text-gray-600">Effort:</span>
-                <span className={`px-2 py-1 rounded text-xs font-medium ${effortColors[strategy.effort]}`}>
+                <span className={`px-2 py-1 rounded text-xs font-medium ${effortColors[strategy.effort as keyof typeof effortColors]}`}>
                   {strategy.effort.toUpperCase()}
                 </span>
               </div>
               <div className="flex items-center gap-2">
                 <Zap className="w-4 h-4 text-gray-500" />
                 <span className="text-sm text-gray-600">Impact:</span>
-                <span className={`px-2 py-1 rounded text-xs font-medium ${impactColors[strategy.impact]}`}>
+                <span className={`px-2 py-1 rounded text-xs font-medium ${impactColors[strategy.impact as keyof typeof impactColors]}`}>
                   {strategy.impact.toUpperCase()}
                 </span>
               </div>
